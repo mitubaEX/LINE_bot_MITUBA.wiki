@@ -1,6 +1,5 @@
 Welcome to the LINE_bot_MITUBA wiki!
 
-# 機能要求
 13:00, 20:00に通知を送り，ユーザに金額をメッセージとして送信させる．
 
 ## 機能要求
